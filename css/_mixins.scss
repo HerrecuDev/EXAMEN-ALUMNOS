@@ -1,0 +1,26 @@
+//**********************************************************************
+//                  FUNCIONES
+//**********************************************************************
+@mixin estilos_boton () {
+
+    background-color: $color_barra_header;
+    color: white;
+    padding: 15px;
+    font-size: 12px;
+    border: none;
+    display: block;
+    justify-self: center;
+    text-decoration: none;
+}
+
+@mixin dispositivo($formato){
+    @media screen and (min-width:$formato){
+        @content;
+    }
+}
+
+
+
+
+
+    
